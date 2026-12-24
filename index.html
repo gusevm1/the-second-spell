@@ -3,54 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a101b">
-<title>The Second Spell · Frieren vs Ainz Ooal Gown</title>
-<meta name="description" content="Explore all 24 Kling 4.5 takes behind a 65-second fan animation. See the prompts, alternate endings and final cut.">
+<title>Frieren vs Ainz Ooal Gown · Kling 4.5 editing breakdown</title>
+<meta name="description" content="Compare four edits, inspect 24 source takes and see which prompts and frames went into each shot of this 65-second fan animation.">
 <meta property="og:image" content="https://gusevm1.github.io/the-second-spell/stills/edit.jpg">
 <link rel="stylesheet" href="style.css">
 <script defer src="archive.js"></script>
 <script defer src="viewer.js"></script>
 </head>
 <body>
-<header><a href="./" class="brand"><span class="sigil" aria-hidden="true">✦</span> The Second Spell</a>
-<nav><a href="#archive">Takes</a><a href="#timeline">Timeline</a><a href="https://github.com/gusevm1/the-second-spell">GitHub ↗</a></nav></header>
-<main>
-<section class="hero">
-<div class="art"><img src="stills/edit.jpg" alt="Frieren’s staff meets Ainz’s luminous violet ward"></div>
-<div class="title">
-<div class="label gold">Production archive &nbsp; / &nbsp; Kling 4.5</div>
-<h1>The Second<br><em>Spell</em></h1>
-<p>Frieren vs Ainz Ooal Gown</p>
-<div class="actions"><a class="primary" href="https://www.youtube.com/watch?v=cMmZNEe65b8">▶ &nbsp; Watch the film</a><a href="https://www.youtube.com/shorts/iCFmUuGGXcA">Short ↗</a></div>
+<header><div class="wrap row">
+<a href="./" class="brand"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M7 3v18M17 3v18M2 9h5m10 0h5M2 15h5m10 0h5M7 12h10"/></svg>Kling 4.5</a>
+<nav><a href="#archive">Takes</a><a href="#timeline">Timeline</a><a href="https://github.com/gusevm1/the-second-spell">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro row">
+<div><h1>Frieren vs Ainz Ooal Gown</h1><p>65 seconds of fan animation. 16 takes used, 8 cut.</p></div>
+<div class="row actions"><a class="primary" href="https://www.youtube.com/watch?v=cMmZNEe65b8">Watch on YouTube ↗</a><a href="https://www.youtube.com/shorts/iCFmUuGGXcA">Short ↗</a></div>
+</section>
+<section id="examples" aria-label="Before and after comparisons">
+<div class="row"><h2>What changed</h2><span class="muted">Silent clips · Flashing lights</span></div>
+<div id="topics" role="group" aria-label="Choose an edit"></div>
+<div class="compare">
+<article><div class="screen"><video id="before" preload="metadata" muted playsinline></video><span>Before</span></div><p id="problem"></p><a id="oldTake"></a></article>
+<article><div class="screen"><video id="after" preload="metadata" muted playsinline></video><span>Final cut</span></div><p id="solution"></p><a id="newTake"></a><a id="toEdit"></a></article>
 </div>
+<div id="controls" class="row">
+<button id="play" type="button">▶ Play both</button>
+<input type="range" id="scrub" min="0" step="1" value="0" aria-label="Comparison frame">
+<output id="position" for="scrub"></output>
+<button id="speed" aria-label="Half speed" aria-pressed="false">0.5×</button>
+</div>
+<p id="error" role="alert" hidden>Playback failed. Open the linked takes below each video to view them separately.</p>
 </section>
 <section id="archive">
-<div class="label gold">01 &nbsp; / &nbsp; Production</div>
-<div class="sectionhead"><h2>The takes</h2><p>24 takes · 29 sections · 65 seconds</p></div>
-<p>Open a take to see its prompt and jump to the corresponding edit. All previews are silent. The fight contains bright flashes.</p>
-<div class="filters"><div id="filters" role="group" aria-label="Filter takes"></div><input id="query" type="search" placeholder="Search prompts…" aria-label="Search titles and prompts"></div>
-<div id="grid"></div><p id="empty" hidden>No takes match this search. <button id="reset">Clear filters</button></p>
+<div class="row"><h2>Source takes <span id="count"></span></h2><input id="query" type="search" placeholder="Search takes and prompts" aria-label="Search takes and prompts"></div>
+<div class="row tools"><div id="filters" role="group" aria-label="Filter by use"></div>
+<select id="group" aria-label="Scene type"><option value="">All scenes</option></select></div>
+<div id="grid"></div><p id="empty" hidden>No matching takes. <button id="reset">Clear filters</button></p>
 <noscript><a href="https://github.com/gusevm1/the-second-spell/blob/main/TAKES.md">Browse the take index on GitHub</a></noscript>
 </section>
 <section id="timeline">
-<div class="label gold">02 &nbsp; / &nbsp; Picture edit</div>
-<div class="sectionhead"><h2>The final cut</h2><a href="timeline.csv" download>Cut list ↓</a></div>
-<p>Choose a section to play from that cut. The last two digits count frames at 24 fps.</p>
+<div class="row"><h2>Final cut</h2><a href="timeline.csv" download>Download CSV ↓</a></div>
+<p>Open a section to inspect its sources. Timecodes show minutes, seconds and frames at 24 fps.</p>
 <div id="chapters"></div>
 </section>
 </main>
-<footer>Unofficial fan animation &nbsp; · &nbsp; Made with Kling 4.5 and local editing tools. <a href="https://github.com/gusevm1/the-second-spell/blob/main/NOTES.md">Read the edit notes ↗</a></footer>
-<dialog id="screen" aria-labelledby="name">
-<div class="bar"><span id="counter" class="label gold"></span><div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close viewer">×</button></div></div>
+<footer class="wrap row"><span>Unofficial fan animation · Kling 4.5 and local editing</span><nav><a href="https://github.com/gusevm1/the-second-spell/blob/main/NOTES.md">Edit notes ↗</a><a href="https://github.com/gusevm1/the-second-spell/blob/main/tools/spill.py">Lighting code ↗</a></nav></footer>
+<dialog id="viewer" aria-labelledby="name">
+<div class="bar row"><span id="counter"></span><div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close viewer">×</button></div></div>
 <div class="layout">
-<div class="player"><video id="video" playsinline controls muted preload="metadata"></video>
-<div id="caption"></div>
-<div class="related" id="related"></div>
-<div class="foot"><button id="share">Copy link</button><a href="https://www.youtube.com/watch?v=cMmZNEe65b8">Film with sound ↗</a></div>
+<div><video id="video" muted playsinline controls preload="metadata"></video>
+<div id="caption"></div><div class="row meta"><button id="share">Copy link</button><a id="movie">Open MP4 ↗</a><a id="sound">YouTube ↗</a></div>
 </div>
 <div class="copy"><h2 id="name"></h2><p id="note"></p>
-<div id="prompt"><div class="bar"><span class="label">Submitted prompt</span><button id="copy">Copy text</button></div><pre id="text"></pre><a id="raw">Open plain text ↗</a></div>
-<div id="sectionList"></div></div>
-</div></dialog>
+<h3 id="relatedTitle"></h3><div id="related"></div>
+<div id="materials">
+<h3>Prompt inputs</h3><div id="inputs"></div><p id="unavailable">Text labels identify references omitted from the public archive.</p>
+<details id="prompt"><summary>Submitted prompt</summary><div class="row meta"><button id="copy">Copy text</button><a id="raw">Plain text ↗</a></div><pre id="text"></pre></details>
+</div>
+</div></div>
+</dialog>
 </body>
 </html>

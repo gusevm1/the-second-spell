@@ -23,8 +23,12 @@ def build(verify=False):
     takes = json.loads((ROOT / "takes.json").read_text(encoding="utf8"))
     ids = {item["id"] for item in takes}
     assert len(ids) == len(takes) == 24
+    used_inputs = {name for t in takes for name in t["inputs"] if name.endswith(".png")}
+    assert used_inputs == {p.name for p in (ROOT / "inputs").iterdir() if not p.name.startswith(".")}
+    assert len(used_inputs) == 52
     with (ROOT / "timeline.csv").open(encoding="utf8") as source:
         scenes = list(csv.DictReader(source))
+    lengths = {t["id"]: t["frames"] for t in takes}
     end = 0
     for scene in scenes:
         start = scene["start"] = int(scene["start"])
@@ -33,8 +37,21 @@ def build(verify=False):
         assert scene["takes"] and set(scene["takes"]) <= ids
         assert start == end and scene["frames"] > 0
         assert scene["timecode"] == f"00:{start//1440:02}:{start//24%60:02}:{start%24:02}"
+        parts = []
+        for key, spec in zip(scene["takes"], scene.pop("ranges").split(), strict=True):
+            frames, offset = spec.split("@")
+            first, last = map(int, frames.split("-"))
+            assert 0 <= first <= last < lengths[key]
+            assert 0 <= int(offset) < scene["frames"]
+            if parts:
+                assert int(offset) > parts[-1]["offset"]
+            else:
+                assert int(offset) == 0
+            parts.append(dict(id=key, first=first, last=last, offset=int(offset)))
+        scene["parts"] = parts
         end += scene["frames"]
     assert len(scenes) == 29 and end == 1560
+    assert len({key for s in scenes for key in s["takes"]}) == 16
     if verify:
         check_movie("edit", end)
     md = ["# Take index", "", "Click a still for the silent MP4. Times point to related sections of the finished edit at 24 fps. A take can contribute just a few frames.", "",
@@ -44,6 +61,10 @@ def build(verify=False):
         assert key.isalpha() and (ROOT / "stills" / (key + ".jpg")).is_file()
         if verify:
             check_movie(key, take["frames"])
+        assert len(take["inputs"]) == (take["refs"] or 2)
+        for name in take["inputs"]:
+            if name.endswith(".png"):
+                assert Path(name).name == name and (ROOT / "inputs" / name).is_file()
         p = f"prompts/{key}.txt"
         take["prompt"] = (ROOT / p).read_text(encoding="utf8").strip()
         take["sections"] = [j for j, scene in enumerate(scenes) if key in scene["takes"]]

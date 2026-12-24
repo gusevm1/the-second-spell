@@ -1,30 +1,30 @@
-section,timecode,start,frames,takes
-The flooded dial,00:00:00:00,0,76,duel
-Interception,00:00:03:04,76,92,duel
-Turquoise and gold,00:00:07:00,168,127,duel
-Event horizon,00:00:12:07,295,77,duel
-Escape velocity,00:00:15:12,372,73,chase
-Ward,00:00:18:13,445,43,chase wake
-The returning wave,00:00:20:08,488,93,chase
-Gold,00:00:24:05,581,30,heel
-Rising drop,00:00:25:11,611,71,duel finale
-The ridge,00:00:28:10,682,44,finale
-Wrist to water,00:00:30:06,726,27,press
-Crushing force,00:00:31:09,753,6,finale
-Pressure,00:00:31:15,759,22,finale
-Crushing force,00:00:32:13,781,21,finale
-The keystone,00:00:33:10,802,86,gravity
-Prism,00:00:37:00,888,74,gravity staff
-The mirrors,00:00:40:02,962,22,finale
-Capture,00:00:41:00,984,45,catch
-White core,00:00:42:21,1029,25,finale
-Singularity,00:00:43:22,1054,81,cataclysm
-Avalanche,00:00:47:07,1135,37,cataclysm
-Cathedral fall,00:00:48:20,1172,25,finale
-Release,00:00:49:21,1197,16,finale
-Blink,00:00:50:13,1213,96,overlook footfall exit
-Parting,00:00:54:13,1309,35,exit
-Ivory,00:00:56:00,1344,58,ivorywalk
-Silver-detail,00:00:58:10,1402,80,naillift silverwalk
-Parting,00:01:01:18,1482,22,exit
-The ruins,00:01:02:16,1504,56,exit
+section,timecode,start,frames,takes,ranges
+First attack,00:00:00:00,0,76,duel,31-102@0
+Pillar impact,00:00:03:04,76,92,duel,103-190@0
+Water and fire,00:00:07:00,168,127,duel,191-310@0
+Black hole opens,00:00:12:07,295,77,duel,311-383@0
+Frieren escapes,00:00:15:12,372,73,chase,11-83@0
+Shield deflection,00:00:18:13,445,43,chase wake,84-94@0 1-65@11
+Wave returns,00:00:20:08,488,93,chase,97-189@0
+Reflection crosses the floor,00:00:24:05,581,30,heel,0-62@0
+Water drop rises,00:00:25:11,611,71,duel finale,490-534@0 37-59@48
+Blast hits the ridge,00:00:28:10,682,44,finale,60-103@0
+Ainz lowers his hand,00:00:30:06,726,27,press,2-70@0
+Gravity starts,00:00:31:09,753,6,finale,114-119@0
+Water flattens,00:00:31:15,759,22,finale,120-141@0
+Stone falls,00:00:32:13,781,21,finale,142-162@0
+Frieren dodges the blocks,00:00:33:10,802,86,gravity,14-106@0
+Staff fires,00:00:37:00,888,74,gravity staff,107-125@0 17-92@19
+Beam reflects,00:00:40:02,962,22,finale,355-376@0
+Ainz catches the spell,00:00:41:00,984,45,catch,1-95@0
+Spells collide,00:00:42:21,1029,25,finale,422-446@0
+Black hole expands,00:00:43:22,1054,81,cataclysm,11-100@0
+Shockwave,00:00:47:07,1135,37,cataclysm,110-146@0
+Cathedral collapses,00:00:48:20,1172,25,finale,505-529@0
+Ainz releases the spell,00:00:49:21,1197,16,finale,530-545@0
+Teleport,00:00:50:13,1213,96,overlook footfall exit,2-86@0 90-93@41 19-80@45
+Fighters separate,00:00:54:13,1309,35,exit,81-115@0
+Ainz walks away,00:00:56:00,1344,58,ivorywalk,44-101@0
+Frieren checks her nails,00:00:58:10,1402,80,naillift silverwalk,11-71@0 97-118@58
+Fighters leave,00:01:01:18,1482,22,exit,122-143@0
+Wide shot of the ruins,00:01:02:16,1504,56,exit,144-199@0

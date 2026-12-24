@@ -6,3 +6,17 @@ __pycache__/
 *.dat
 *.wav
 *.blend*
+.fal/
+.jobs/
+.audio/
+.sfx/
+.venv/
+.claude/
+**/settings.local.json
+**/input.json
+**/job.json
+**/result.json
+**/receipt.json
+**/upload*.txt
+*.pem
+*.key
