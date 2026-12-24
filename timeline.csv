@@ -1,0 +1,30 @@
+section,timecode,start,frames,takes
+The flooded dial,00:00:00:00,0,76,duel
+Interception,00:00:03:04,76,92,duel
+Turquoise and gold,00:00:07:00,168,127,duel
+Event horizon,00:00:12:07,295,77,duel
+Escape velocity,00:00:15:12,372,73,chase
+Ward,00:00:18:13,445,43,chase wake
+The returning wave,00:00:20:08,488,93,chase
+Gold,00:00:24:05,581,30,heel
+Rising drop,00:00:25:11,611,71,duel finale
+The ridge,00:00:28:10,682,44,finale
+Wrist to water,00:00:30:06,726,27,press
+Crushing force,00:00:31:09,753,6,finale
+Pressure,00:00:31:15,759,22,finale
+Crushing force,00:00:32:13,781,21,finale
+The keystone,00:00:33:10,802,86,gravity
+Prism,00:00:37:00,888,74,gravity staff
+The mirrors,00:00:40:02,962,22,finale
+Capture,00:00:41:00,984,45,catch
+White core,00:00:42:21,1029,25,finale
+Singularity,00:00:43:22,1054,81,cataclysm
+Avalanche,00:00:47:07,1135,37,cataclysm
+Cathedral fall,00:00:48:20,1172,25,finale
+Release,00:00:49:21,1197,16,finale
+Blink,00:00:50:13,1213,96,overlook footfall exit
+Parting,00:00:54:13,1309,35,exit
+Ivory,00:00:56:00,1344,58,ivorywalk
+Silver-detail,00:00:58:10,1402,80,naillift silverwalk
+Parting,00:01:01:18,1482,22,exit
+The ruins,00:01:02:16,1504,56,exit

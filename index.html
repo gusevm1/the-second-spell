@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a101b">
+<title>The Second Spell · Frieren vs Ainz Ooal Gown</title>
+<meta name="description" content="Explore all 24 Kling 4.5 takes behind a 65-second fan animation. See the prompts, alternate endings and final cut.">
+<meta property="og:image" content="https://gusevm1.github.io/the-second-spell/stills/edit.jpg">
+<link rel="stylesheet" href="style.css">
+<script defer src="archive.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header><a href="./" class="brand"><span class="sigil" aria-hidden="true">✦</span> The Second Spell</a>
+<nav><a href="#archive">Takes</a><a href="#timeline">Timeline</a><a href="https://github.com/gusevm1/the-second-spell">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="art"><img src="stills/edit.jpg" alt="Frieren’s staff meets Ainz’s luminous violet ward"></div>
+<div class="title">
+<div class="label gold">Production archive &nbsp; / &nbsp; Kling 4.5</div>
+<h1>The Second<br><em>Spell</em></h1>
+<p>Frieren vs Ainz Ooal Gown</p>
+<div class="actions"><a class="primary" href="https://www.youtube.com/watch?v=cMmZNEe65b8">▶ &nbsp; Watch the film</a><a href="https://www.youtube.com/shorts/iCFmUuGGXcA">Short ↗</a></div>
+</div>
+</section>
+<section id="archive">
+<div class="label gold">01 &nbsp; / &nbsp; Production</div>
+<div class="sectionhead"><h2>The takes</h2><p>24 takes · 29 sections · 65 seconds</p></div>
+<p>Open a take to see its prompt and jump to the corresponding edit. All previews are silent. The fight contains bright flashes.</p>
+<div class="filters"><div id="filters" role="group" aria-label="Filter takes"></div><input id="query" type="search" placeholder="Search prompts…" aria-label="Search titles and prompts"></div>
+<div id="grid"></div><p id="empty" hidden>No takes match this search. <button id="reset">Clear filters</button></p>
+<noscript><a href="https://github.com/gusevm1/the-second-spell/blob/main/TAKES.md">Browse the take index on GitHub</a></noscript>
+</section>
+<section id="timeline">
+<div class="label gold">02 &nbsp; / &nbsp; Picture edit</div>
+<div class="sectionhead"><h2>The final cut</h2><a href="timeline.csv" download>Cut list ↓</a></div>
+<p>Choose a section to play from that cut. The last two digits count frames at 24 fps.</p>
+<div id="chapters"></div>
+</section>
+</main>
+<footer>Unofficial fan animation &nbsp; · &nbsp; Made with Kling 4.5 and local editing tools. <a href="https://github.com/gusevm1/the-second-spell/blob/main/NOTES.md">Read the edit notes ↗</a></footer>
+<dialog id="screen" aria-labelledby="name">
+<div class="bar"><span id="counter" class="label gold"></span><div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close viewer">×</button></div></div>
+<div class="layout">
+<div class="player"><video id="video" playsinline controls muted preload="metadata"></video>
+<div id="caption"></div>
+<div class="related" id="related"></div>
+<div class="foot"><button id="share">Copy link</button><a href="https://www.youtube.com/watch?v=cMmZNEe65b8">Film with sound ↗</a></div>
+</div>
+<div class="copy"><h2 id="name"></h2><p id="note"></p>
+<div id="prompt"><div class="bar"><span class="label">Submitted prompt</span><button id="copy">Copy text</button></div><pre id="text"></pre><a id="raw">Open plain text ↗</a></div>
+<div id="sectionList"></div></div>
+</div></dialog>
+</body>
+</html>

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "second",
+    "title": "Four references",
+    "group": "Blocking",
+    "note": "An early pass used four images for staging, character design and spell color. Compare the time spent setting up each cast with the next take.",
+    "seconds": 25,
+    "refs": 4,
+    "frames": 601
+  },
+  {
+    "id": "duel",
+    "title": "The flooded dial",
+    "group": "Blocking",
+    "note": "The first 372 frames set the pace. Keep the impact against the pillar, replace the slow stretch after the black hole, then bring back the floating drop.",
+    "seconds": 25,
+    "refs": 8,
+    "frames": 601
+  },
+  {
+    "id": "chase",
+    "title": "Escape velocity",
+    "group": "Blocking",
+    "note": "Let the pull of the black hole accelerate Frieren. The orbit gives her a way out and keeps both mages moving through the same space.",
+    "seconds": 8,
+    "refs": 9,
+    "frames": 193
+  },
+  {
+    "id": "finale",
+    "title": "The weight of heaven",
+    "group": "Blocking",
+    "note": "The six-step walk under shattering shields held the same idea too long. Keep the falling cathedral and give Frieren a faster answer to gravity.",
+    "seconds": 25,
+    "refs": 9,
+    "frames": 601
+  },
+  {
+    "id": "wake",
+    "title": "Deflection",
+    "group": "Bridges",
+    "note": "Follow the deflected pink streak down to the water. The crest at the end gives the returning wave a direction.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "heel",
+    "title": "The golden trace",
+    "group": "Bridges",
+    "note": "Take the camera down to boot height. A reflected line becomes a ripple, so the next drop has a reason to move.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "press",
+    "title": "Wrist to water",
+    "group": "Bridges",
+    "note": "The wrist and the water move together. Compress three seconds into 27 frames so the gesture reads as an order.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "gravity",
+    "title": "The keystone",
+    "group": "Destruction",
+    "note": "Ainz turns gravity sideways. Frieren escapes through the closing gap. Keep the corners of the falling blocks in view long enough to read the near miss.",
+    "seconds": 6,
+    "refs": 9,
+    "frames": 145
+  },
+  {
+    "id": "staff",
+    "title": "The needle",
+    "group": "Destruction",
+    "note": "Isolate the staff head so the beam clearly comes from the ruby. In the edit, light reaches the wet floor just ahead of the impact.",
+    "seconds": 4,
+    "refs": 6,
+    "frames": 97
+  },
+  {
+    "id": "settle",
+    "title": "Across the crater",
+    "group": "Bridges",
+    "note": "An early route from the falling stone to the last surviving tile. The later reveal gets to Frieren sooner.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "approach",
+    "title": "Out of the dust",
+    "group": "Bridges",
+    "note": "A slow approach made the return to the two-shot feel like a third act. A single teleport eventually replaced it.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "exit",
+    "title": "After the duel",
+    "group": "Departure",
+    "note": "The pullback survived. Keep both silhouettes growing smaller until the broken architecture takes over the composition.",
+    "seconds": 9,
+    "refs": 7,
+    "frames": 217
+  },
+  {
+    "id": "catch",
+    "title": "Capture",
+    "group": "Destruction",
+    "note": "Bend the scattered rays into one blue plane. Show Ainz taking control of the incoming attack before the view widens.",
+    "seconds": 4,
+    "refs": 0,
+    "frames": 97
+  },
+  {
+    "id": "cataclysm",
+    "title": "Singularity",
+    "group": "Destruction",
+    "note": "The collapse needed a visible cause. Hold the vanishing point over the cathedral, then cut from compression to the stone coming apart.",
+    "seconds": 7,
+    "refs": 9,
+    "frames": 169
+  },
+  {
+    "id": "claim",
+    "title": "Finders",
+    "group": "Outtakes",
+    "note": "A treasure chest once started the fight. Dropping this opening puts the first exchange in the first second.",
+    "seconds": 5,
+    "refs": 6,
+    "frames": 121
+  },
+  {
+    "id": "mimic",
+    "title": "Keepers",
+    "group": "Outtakes",
+    "note": "The chest survived the destruction in an earlier comic ending. Both mages walking away gave the damage a quieter punchline.",
+    "seconds": 6,
+    "refs": 7,
+    "frames": 145
+  },
+  {
+    "id": "flee",
+    "title": "The escape",
+    "group": "Outtakes",
+    "note": "A second ending played the chest gag as physical comedy. Compare the timing with the restraint of the final walk.",
+    "seconds": 6,
+    "refs": 7,
+    "frames": 145
+  },
+  {
+    "id": "overlook",
+    "title": "Across the divide",
+    "group": "Departure",
+    "note": "Pull away from the skeletal hand and find Frieren in the ruins. The first 41 frames of the edited bridge lead into the teleport.",
+    "seconds": 5,
+    "refs": 0,
+    "frames": 121
+  },
+  {
+    "id": "footfall",
+    "title": "Four frames",
+    "group": "Departure",
+    "note": "Only four frames of the edited approach remain between the rubble and the two-shot. The red eyes and shoulder outline help sell the cut.",
+    "seconds": 5,
+    "refs": 0,
+    "frames": 121
+  },
+  {
+    "id": "stride",
+    "title": "One more step",
+    "group": "Departure",
+    "note": "A second bridge extended the approach. Removing the middle of that move made the arrival feel instantaneous.",
+    "seconds": 4,
+    "refs": 0,
+    "frames": 97
+  },
+  {
+    "id": "ivorywalk",
+    "title": "Ivory",
+    "group": "Departure",
+    "note": "Hold the angle on Ainz as he walks away, then match the direction of the cool light on Frieren.",
+    "seconds": 5,
+    "refs": 5,
+    "frames": 121
+  },
+  {
+    "id": "silverwalk",
+    "title": "Silver",
+    "group": "Departure",
+    "note": "The original walk had the right expression. The final edit saves its last 22 frames for the settled pose after the pickup.",
+    "seconds": 6,
+    "refs": 5,
+    "frames": 145
+  },
+  {
+    "id": "nailturn",
+    "title": "Turn the wrist",
+    "group": "Departure",
+    "note": "An alternate pickup starts with the forearm up. Compare the finger spacing to the version that starts lower.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  },
+  {
+    "id": "naillift",
+    "title": "Lift the hand",
+    "group": "Departure",
+    "note": "The chosen pickup skips three exposures around the doubled pinky. The first 58 frames of the final close-up come from this take.",
+    "seconds": 3,
+    "refs": 0,
+    "frames": 73
+  }
+]
